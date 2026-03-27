@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:gui_simples/register_page.dart';
 
 void main() {
   runApp(const MainApp());
@@ -14,9 +15,6 @@ class MainApp extends StatelessWidget {
       useMaterial3: false,
     );
 
-    return MaterialApp(
-      home: Scaffold(body: Text('Hello, World!')),
-      theme: themeData,
-    );
+    return MaterialApp(home: RegisterPage(), theme: themeData);
   }
 }
